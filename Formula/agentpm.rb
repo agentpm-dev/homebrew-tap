@@ -1,23 +1,23 @@
 class Agentpm < Formula
   desc "AgentPM CLI"
   homepage "https://github.com/agentpm-dev/cli"
-  version "0.1.48"
+  version "0.1.49"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-aarch64-apple-darwin.tar.gz"
-      sha256 "8d62efa1660ec725245fb96380ea3494d2861175addac1dfc770b126175c0b59"
+      url "https://github.com/agentpm-dev/cli/releases/download/v0.1.49/agentpm-aarch64-apple-darwin.tar.gz"
+      sha256 "d1cf71539c8d1d56dfc7e9c2ed2f0ccdf6143f7ff5ccc1de32f6081a16ed3109"
     else
-      url "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-x86_64-apple-darwin.tar.gz"
-      sha256 "8d47de1702602a354f19ce855d46450715e0d05033873e6b2beb5645a5c8cde5"
+      url "https://github.com/agentpm-dev/cli/releases/download/v0.1.49/agentpm-x86_64-apple-darwin.tar.gz"
+      sha256 "5ff75c004e7535ec2f4f66cba5497b0df95491166ad723a379c8982841ef4e38"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/agentpm-dev/cli/releases/download/v0.1.48/agentpm-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "68c442684515c6f50393da2c3af736c5874a11eac17e00a70eeeebb449f54277"
+      url "https://github.com/agentpm-dev/cli/releases/download/v0.1.49/agentpm-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8e73a528e8b9717cee6553be57dfe88591cb01318f31cb4663895d24b24a7804"
     else
       odie "Unsupported architecture"
     end
